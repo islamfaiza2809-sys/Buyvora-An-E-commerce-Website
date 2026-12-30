@@ -55,6 +55,36 @@ Explore the live application:
 
 **[https://buyvora-frontend.vercel.app/](https://buyvora-frontend.vercel.app/)**
 
+## 📸 App Preview
+
+Explore the Buyvora e-commerce platform through the following screenshots.
+
+![Buyvora Preview 1](./screenshots/Screenshot%202026-12-30%20141731.png)
+
+![Buyvora Preview 2](./screenshots/Screenshot%202026-12-30%20141907.png)
+
+![Buyvora Preview 3](./screenshots/Screenshot%202026-12-30%20142105.png)
+
+![Buyvora Preview 4](./screenshots/Screenshot%202026-12-30%20142205.png)
+
+![Buyvora Preview 5](./screenshots/Screenshot%202026-12-30%20142234.png)
+
+![Buyvora Preview 6](./screenshots/Screenshot%202026-12-30%20142312.png)
+
+![Buyvora Preview 7](./screenshots/Screenshot%202026-12-30%20142429.png)
+
+![Buyvora Preview 8](./screenshots/Screenshot%202026-12-30%20142506.png)
+
+![Buyvora Preview 9](./screenshots/Screenshot%202026-12-30%20142718.png)
+
+![Buyvora Preview 10](./screenshots/Screenshot%202026-12-30%20142739.png)
+
+![Buyvora Preview 11](./screenshots/Screenshot%202026-12-30%20142820.png)
+
+![Buyvora Preview 12](./screenshots/Screenshot%202026-12-30%20142910.png)
+
+![Buyvora Preview 13](./screenshots/Screenshot%202026-12-30%20142939.png)
+
 ## Project Architecture
 
 Buyvora follows a full-stack architecture:
