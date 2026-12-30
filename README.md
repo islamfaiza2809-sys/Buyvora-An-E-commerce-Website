@@ -55,7 +55,7 @@ Explore the live application:
 
 **[https://buyvora-frontend.vercel.app/](https://buyvora-frontend.vercel.app/)**
 
-## 📸 App Preview
+## App Preview
 
 Explore the Buyvora e-commerce platform through the following screenshots.
 
